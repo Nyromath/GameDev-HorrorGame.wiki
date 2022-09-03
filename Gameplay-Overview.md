@@ -24,7 +24,7 @@
 * Scarce resources and limited choice factors.
 * Balancing difficulty level(s)
 * Forced situations.
-* Proper illumination with player-operated flashlight.
+* Proper illumination with player-held torch.
 
 
 ## Desired Enemy AI:
