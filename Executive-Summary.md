@@ -1,0 +1,5 @@
+The goal for this horror game is to create an experience that blends adrenaline pumping horror game aspects and fun gameplay elements to create an experience that is both satisfyingly scary and enjoyable to play.
+
+The game will be set in a medieval fantasy setting. The player begins by entering a crypt to locate the source of the monster's power. The environment will be set in a crypt and include traversing the dungeons, the player will need to avoid monsters reaching the end goal to complete the game.
+
+We want the game to be fairly short and non-repetitive, so we're planning to only have 3 or so levels that increase in difficulty. Things the player may encounter in these levels are monsters that pursue and attack them, puzzles utilizing Light and Dark sections of the environment, locked doors and passageways that require specific items or actions to unlock, and a handful of safe zones to avoid monsters and recover health (and give the player a chance to breathe).
